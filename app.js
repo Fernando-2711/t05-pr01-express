@@ -22,6 +22,13 @@ app.get('/api/estado', (req, res) => {
         fecha: new Date().toISOString()
     });
 });
+// Ruta 4: version de la aplicacion.
+app.get('/version', (req, res) => {
+    res.json({
+        version: '2.0',
+        mensaje: 'Aplicacion actualizada desde GitHub'
+    });
+});
 
 // Iniciar servidor.
 app.listen(port, '0.0.0.0', () => {
