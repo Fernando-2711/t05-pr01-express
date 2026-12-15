@@ -1,0 +1,13 @@
+{
+    "name": "t05-pr01-express",
+    "version": "1.0.0",
+    "private": true,
+    "description": "Primera aplicacion Express en AWS",
+    "main": "app.js",
+    "scripts": {
+        "start": "node app.js"
+    },
+    "dependencies": {
+        "express": "5.3.0"
+    }
+}
